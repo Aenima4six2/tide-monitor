@@ -2,6 +2,10 @@
 
 Tide Monitor tracks water levels, tide predictions, and local flooding. Its Water Log pairs field observations with gauge readings so you can see where the water was when you took a photo or wrote a note.
 
+[![Tide Monitor in Portland, Maine. Overview charts observed and predicted water levels, Spacial View shows the Earth, Moon, and Sun, History plots annual levels, and a Water Log entry pairs a photo with a gauge reading.](public/feature-preview.webp)](public/feature-preview.webp)
+
+The preview uses NOAA station 8418150 in Portland, Maine. The example Water Log entry includes a [NOAA station photo](https://cdn.tidesandcurrents.noaa.gov/assets/stationphotos/8418150A.jpg).
+
 On first use, search by waterway, city, or station ID to choose a NOAA water-level or tide-prediction station, an NWS river gauge, or a USGS gauge. Tide Monitor remembers the choice for your account across visits. Use the station picker to change locations.
 
 For a multi-station location, choose **Configure station group** during setup. Give it a name and choose the NWS primary gauge (MHHW), USGS upstream gauge, NOAA reference gauge (NAVD88), NOAA tide prediction station, and airport weather station. Save the group to make it your active location. To change a source later, open **Settings → Edit station group**. Each account stores its own choices. Water Log entries and flood thresholds stay with the primary gauge when you edit companion stations.
