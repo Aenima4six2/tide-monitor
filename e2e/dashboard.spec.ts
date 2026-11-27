@@ -30,7 +30,15 @@ test('compares matched readings and opens issued weather statements', async ({ p
     await route.fulfill({ response, json: payload });
   });
   await overview(page);
-  const change = page.getByRole('region', { name: 'Water level change since yesterday' });
+  const title = 'Water level change since yesterday';
+  const change = page.locator('details').filter({ has: page.getByText(title, { exact: true }) });
+  const toggle = change.getByText(title, { exact: true });
+  const statements = change.getByText('Recent NWS weather statements', { exact: true });
+  await expect(toggle).toBeVisible();
+  await expect(change).not.toHaveAttribute('open');
+  await expect(statements).toBeHidden();
+  await toggle.focus();
+  await toggle.press('Enter');
   await expect(change).toContainText('fell 1.13 ft');
   await expect(change).toContainText('0.98 ft MHHW');
   await expect(change).toContainText('predicted tide fell 0.25 ft');
@@ -40,14 +48,16 @@ test('compares matched readings and opens issued weather statements', async ({ p
   await change.getByRole('button', { name: 'Local advisory · Coastal Flood Advisory' }).click();
   await expect(page.getByRole('dialog')).toContainText('Low-lying streets may flood');
   await page.getByRole('dialog').getByRole('button', { name: 'Cancel' }).click();
-  await change.getByText('Recent NWS weather statements', { exact: true }).click();
+  await statements.click();
   await change.getByText(/Coastal Flood Advisory · Cancellation/).click();
   await expect(change).toContainText('Water has receded below advisory levels.');
   await expect(change.getByRole('link', { name: 'Source statement from NWS' })).toHaveAttribute(
     'href',
     'https://api.weather.gov/alerts/qa-cancellation',
   );
-  await change.getByText('Recent NWS weather statements', { exact: true }).click();
+  await toggle.click();
+  await expect(change).not.toHaveAttribute('open');
+  await expect(statements).toBeHidden();
 });
 
 test('displays live monitoring panels, readable charts, and responsive navigation', async ({

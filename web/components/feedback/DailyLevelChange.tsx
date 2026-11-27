@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { RecentWeatherStatements } from './RecentWeatherStatements.tsx';
 import type { Site } from '../../../shared/stations.ts';
 import type { Advisory, Point } from '../../../shared/water.ts';
@@ -18,29 +19,36 @@ function relativeToTide(delta: number) {
   return feet(Math.abs(delta)) + (delta > 0 ? ' ft above prediction' : ' ft below prediction');
 }
 
-export function DailyLevelChange({
-  site,
-  now,
-  gauge,
-  tideGauge,
-  alerts,
-  onAdvisory,
-}: {
+type ComparisonProps = {
   site: Site;
   now: number;
   gauge: Gauge;
   tideGauge?: TideGauge;
   alerts: Advisory[];
   onAdvisory: (a: Advisory) => void;
-}) {
+};
+
+export function DailyLevelChange(props: ComparisonProps) {
+  const [open, setOpen] = useState(false);
+  return (
+    <details
+      className="inline-details daily-change"
+      onToggle={event => setOpen(event.currentTarget.open)}
+    >
+      <summary>Water level change since yesterday</summary>
+      {open && <Comparison {...props} />}
+    </details>
+  );
+}
+
+function Comparison({ site, now, gauge, tideGauge, alerts, onAdvisory }: ComparisonProps) {
   const zone = site.timezone;
   const primary = dailyLevelChange(gauge.observed, now, zone, site.product === 'usgs' ? 8 : 3);
   const reference = tideGauge && site.product === 'local';
   const tidePair = reference ? dailyLevelChange(tideGauge.observed, now, zone, 3) : primary;
   const tide = tidePair && tideGauge && comparePrediction(tidePair, tideGauge.astronomical);
   return (
-    <section className="daily-change" aria-labelledby="daily-change-title">
-      <h3 id="daily-change-title">Water level change since yesterday</h3>
+    <>
       {primary ? (
         <>
           <p>
@@ -109,6 +117,6 @@ export function DailyLevelChange({
         </button>
       ))}
       <RecentWeatherStatements site={site} now={now} />
-    </section>
+    </>
   );
 }

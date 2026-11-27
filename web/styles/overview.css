@@ -59,7 +59,7 @@
   color: var(--muted);
   line-height: 1.45;
 }
-.inline-details summary {
+.inline-details > summary {
   cursor: pointer;
   color: var(--teal);
   font-weight: 750;
@@ -141,11 +141,6 @@
   margin-right: 7px;
 }
 
-.daily-change {
-  margin-top: 16px;
-  padding-top: 14px;
-  border-top: 1px solid var(--border);
-}
 .daily-change .inline-action {
   display: block;
   margin-top: 6px;

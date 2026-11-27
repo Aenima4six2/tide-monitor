@@ -84,7 +84,7 @@
   .presentation footer,
   .presentation .weather-panel,
   .presentation .chart-help,
-  .presentation .inline-details,
+  .presentation .inline-details:not(.daily-change),
   .presentation .outlook-icon,
   .presentation .coastal-hero p,
   .presentation .chart-meta,

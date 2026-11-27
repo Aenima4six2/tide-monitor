@@ -28,6 +28,8 @@ test('fits the 16:9 presentation and keeps the regular outlook aligned', async (
   expect((await page.locator('.level-panel .plot').boundingBox())!.height).toBeGreaterThan(170);
   const lastTide = (await tides.locator('.tide-row:visible').last().boundingBox())!;
   expect(lastTide.y + lastTide.height).toBeLessThan(upcoming.y + upcoming.height);
+  await outlook.getByText('Water level change since yesterday', { exact: true }).click();
+  await expect(outlook.getByText('Recent NWS weather statements', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Exit TV mode' }).click();
   await expect(page).toHaveURL(/#overview$/);
 });
