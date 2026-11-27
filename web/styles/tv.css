@@ -1,0 +1,299 @@
+/* Keep the display selector and exit control reachable on narrow, scrolling presentations. */
+.presentation .topbar {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+}
+.tv-view {
+  font: 700 0.9rem var(--display);
+  color: var(--ink);
+  background: var(--recess);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 7px 10px;
+  min-height: 36px;
+}
+@media (max-width: 760px) {
+  .presentation .bar-inner {
+    flex-wrap: nowrap;
+    padding-block: 6px;
+  }
+}
+@media (max-width: 540px) {
+  .presentation .brand > span:last-child {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+}
+
+@media (min-width: 900px) and (min-height: 640px) and (min-aspect-ratio: 4/3) {
+  .presentation .shell {
+    max-width: min(2060px, 100vw);
+    padding-inline: clamp(19px, 3vw, 56px);
+  }
+  .presentation .bar-inner {
+    min-height: 52px;
+  }
+  .presentation .main {
+    height: calc(100dvh - 53px);
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    padding-block: 11px;
+  }
+  .presentation .main > * {
+    margin: 0;
+  }
+  .presentation .coastal-hero {
+    min-height: 0;
+    padding: 9px 20px;
+  }
+  .presentation .coastal-hero > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 17px;
+  }
+  .presentation .coastal-hero h1 {
+    font-size: clamp(1.9rem, 3.25vw, 3.4rem);
+  }
+  .presentation .coastal-hero .location {
+    margin-bottom: 0;
+    padding-block: 3px;
+  }
+  .presentation .metric {
+    min-height: 83px;
+    padding-block: 7px;
+  }
+  .presentation .reading {
+    margin-top: 3px;
+    font-size: clamp(1.8rem, 2.5vw, 2.85rem);
+  }
+  .presentation .metric-foot {
+    margin-top: 2px;
+  }
+  .presentation .advisory {
+    padding-block: 5px;
+  }
+  .presentation .advisory div {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    column-gap: 10px;
+  }
+  .presentation footer,
+  .presentation .weather-panel,
+  .presentation .chart-help,
+  .presentation .inline-details,
+  .presentation .outlook-icon,
+  .presentation .coastal-hero p,
+  .presentation .chart-meta,
+  .presentation .level-panel .station-tabs,
+  .presentation .level-panel .legend,
+  .presentation .level-panel > .caption,
+  .presentation .tide-panel > .caption,
+  .presentation .tide-row:nth-of-type(n + 5),
+  .presentation .outlook p.small,
+  .presentation .outlook .outline-btn {
+    display: none;
+  }
+  .presentation .dashboard-grid {
+    grid-template-columns: minmax(0, 2.5fr) minmax(250px, 1fr);
+    grid-template-areas: 'levels outlook' 'levels tides';
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+    flex: 1;
+    min-height: 0;
+    gap: 10px;
+  }
+  .presentation .gauge-grid:not(:has(.tide-panel)) {
+    grid-template-areas: 'levels outlook';
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .presentation .dashboard-grid > .panel {
+    padding: clamp(9px, 1.2vw, 19px);
+  }
+  .presentation .outlook,
+  .presentation .tide-panel {
+    overflow: auto;
+  }
+  .presentation .tide-row {
+    padding-block: 6px;
+  }
+  .presentation .tide-row span {
+    display: inline;
+    margin-inline-start: 6px;
+    font-size: 0.76rem;
+  }
+  .presentation .window {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 9px;
+  }
+  .presentation .window div {
+    display: block;
+    padding-block: 3px;
+  }
+  .presentation .window dd {
+    text-align: left;
+  }
+  .presentation .panel-heading {
+    margin-bottom: 7px;
+  }
+  .presentation .level-panel {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .presentation .level-panel .plot {
+    height: auto;
+    min-height: 0;
+    flex: 1 1 0;
+  }
+  .presentation .chart-readout {
+    margin-bottom: 2px;
+    padding-block: 5px;
+  }
+
+  .presentation .page-heading:not(.coastal-hero) {
+    align-items: center;
+  }
+  .presentation .page-heading:not(.coastal-hero) > div {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+  }
+  .presentation .page-heading:not(.coastal-hero) .location {
+    margin: 0;
+  }
+  .presentation .page-heading:not(.coastal-hero) h1 {
+    font-size: clamp(1.9rem, 2.8vw, 3rem);
+  }
+  .presentation .page-heading:not(.coastal-hero) p {
+    display: none;
+  }
+
+  .presentation .history-layout {
+    flex: 1;
+    min-height: 0;
+    grid-template: minmax(0, 1fr) / minmax(0, 2fr) minmax(265px, 1fr);
+    gap: 12px;
+  }
+  .presentation .history-layout > .panel {
+    grid-column: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+  }
+  .presentation .history-layout .plot {
+    flex: 1 0 180px;
+    height: auto;
+  }
+  .presentation .history-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow: auto;
+  }
+  .presentation .history-details > .panel {
+    flex: none;
+  }
+  .presentation .history-details .data-row {
+    font-size: clamp(0.9rem, 1vw, 1.15rem);
+  }
+
+  .presentation .water-log-panel {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .presentation .water-log-panel .empty {
+    margin: auto;
+  }
+  .presentation .reports {
+    flex: 1;
+    overflow: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr));
+    align-content: start;
+    align-items: start;
+    gap: 14px;
+    padding: 4px;
+  }
+  .presentation .report {
+    flex-direction: column;
+    padding: clamp(14px, 1.4vw, 24px);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--recess);
+    font-size: clamp(1rem, 1.05vw, 1.25rem);
+  }
+  .presentation .report-status {
+    font: 650 clamp(1.1rem, 1.35vw, 1.5rem) var(--display);
+  }
+  .presentation .report > a {
+    width: 100%;
+  }
+  .presentation .report img {
+    width: 100%;
+    height: clamp(145px, 22vh, 310px);
+    object-fit: contain;
+    background: #08121b;
+  }
+
+  .presentation .orbit-panel {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template: 'toolbar toolbar' auto 'timeline timeline' auto 'stage details' minmax(
+        0,
+        1fr
+      ) 'controls details' auto / minmax(0, 2.4fr) minmax(280px, 1fr);
+  }
+  .presentation .orbit-toolbar {
+    grid-area: toolbar;
+  }
+  .presentation .orbit-timeline {
+    grid-area: timeline;
+  }
+  .presentation .orbital-stage {
+    grid-area: stage;
+    min-height: 0;
+    height: auto;
+  }
+  .presentation .station-callout {
+    padding: 9px 12px;
+    max-height: calc(100% - 24px);
+    overflow: auto;
+    pointer-events: auto;
+  }
+  .presentation .station-level-gauge svg {
+    width: 60px;
+    flex-basis: 60px;
+  }
+  .presentation .orbital-stage canvas {
+    position: absolute;
+    inset: 0;
+  }
+  .presentation .orbit-controls {
+    grid-area: controls;
+  }
+  .presentation .orbit-details {
+    grid-area: details;
+    overflow: auto;
+    border-left: 1px solid var(--border);
+  }
+  .presentation .orbit-stats {
+    grid-template-columns: 1fr;
+  }
+  .presentation .orbit-stats > div + div {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+  .presentation .scene-forecast p,
+  .presentation .orbit-stats p,
+  .presentation .orbit-tide-controls p {
+    font-size: clamp(0.86rem, 0.9vw, 1.05rem);
+  }
+}

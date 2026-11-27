@@ -1,0 +1,47 @@
+.history-layout {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.history-layout > :first-child {
+  grid-column: 1 / -1;
+}
+.history-details {
+  display: contents;
+}
+.history-details > :last-child p:not(.caption) {
+  margin-top: 9px;
+  line-height: 1.45;
+}
+.report {
+  display: flex;
+  gap: 14px;
+  align-items: start;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.report p {
+  margin-top: 4px;
+}
+.report img {
+  width: 94px;
+  height: 84px;
+  display: block;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.report button {
+  margin-left: auto;
+}
+.report-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.export-list {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}

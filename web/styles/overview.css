@@ -1,0 +1,165 @@
+.outlook {
+  background: radial-gradient(ellipse at 4% 0, #23464a, transparent 66%), #132831;
+  border-color: #35555c;
+}
+.outlook-icon {
+  display: grid;
+  place-items: center;
+  background: #275251;
+  color: #acffe7;
+  border: 1px solid #49827a;
+  border-radius: 10px;
+  width: 43px;
+  height: 43px;
+  margin-bottom: 13px;
+}
+.outlook-status {
+  display: block;
+  color: #a4f6d9;
+  margin-top: 9px;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+.outlook p,
+.conditions {
+  color: #bad0da;
+  font-size: 0.91rem;
+  line-height: 1.56;
+  margin-top: 8px;
+}
+.outlook p.small {
+  font-size: 0.83rem;
+  margin-top: 12px;
+}
+.outlook .outline-btn {
+  margin-top: 14px;
+}
+.window {
+  margin-block: 8px;
+}
+.window div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.81rem;
+}
+.window dt {
+  color: var(--muted);
+}
+.window dd {
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+}
+.inline-details {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.inline-details summary {
+  cursor: pointer;
+  color: var(--teal);
+  font-weight: 750;
+  min-height: 24px;
+}
+.inline-details table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 6px;
+}
+.inline-details th,
+.inline-details td {
+  padding: 3px;
+  text-align: right;
+  border-bottom: 1px solid var(--border);
+}
+.inline-details th:first-child,
+.inline-details td:first-child {
+  text-align: left;
+}
+.weather-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin-bottom: 11px;
+}
+.weather-grid > div {
+  border: 1px solid var(--border);
+  background: var(--recess);
+  border-radius: 8px;
+  padding: 11px;
+}
+.weather-grid strong,
+.weather-grid span,
+.weather-grid small {
+  display: block;
+}
+.weather-grid span,
+.weather-grid small {
+  font-size: 0.81rem;
+  color: var(--muted);
+}
+.weather-grid strong {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  margin-block: 4px;
+}
+.tide-row,
+.data-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.86rem;
+}
+.tide-row > div {
+  flex: 1;
+}
+.tide-row > svg {
+  color: var(--teal);
+}
+.tide-row > strong {
+  font-family: var(--display);
+  font-size: 1.01rem;
+  white-space: nowrap;
+}
+.tide-row span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  padding-top: 2px;
+}
+.data-row {
+  justify-content: space-between;
+}
+.data-row input {
+  vertical-align: middle;
+  margin-right: 7px;
+}
+
+.daily-change {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.daily-change .inline-action {
+  display: block;
+  margin-top: 6px;
+}
+
+.weather-statements {
+  margin-top: 10px;
+  font-size: 0.87rem;
+}
+.weather-statements summary {
+  color: var(--teal);
+  cursor: pointer;
+}
+.weather-statements details {
+  padding-block: 8px;
+  border-bottom: 1px solid var(--border);
+}

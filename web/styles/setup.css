@@ -1,0 +1,10 @@
+.setup {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+.setup > .brand {
+  margin-block: 1rem 2rem;
+}
+.setup .station-results {
+  max-height: 45vh;
+}

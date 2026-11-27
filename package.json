@@ -1,0 +1,46 @@
+{
+  "name": "tide-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "deploy": "node --env-file-if-exists=.env scripts/deploy.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "server": "node --env-file-if-exists=.env server/index.ts",
+    "start": "node --env-file-if-exists=.env server/index.ts",
+    "build": "vite build",
+    "check": "tsc --noEmit",
+    "lint": "oxlint --deny-warnings",
+    "lint:fix": "oxlint --deny-warnings --fix",
+    "format": "oxfmt --write",
+    "format:check": "oxfmt --check",
+    "test": "node --test \"server/**/*.test.ts\" \"web/tests/*.test.ts\"",
+    "qa": "npm run build && playwright test",
+    "research": "node --env-file-if-exists=.env scripts/research.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource-variable/space-grotesk": "^5.3.0",
+    "astronomy-engine": "^2.1.19",
+    "chart.js": "^4.6.2",
+    "express": "^5.3.0",
+    "lucide-react": "^0.577.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tz-lookup": "^6.1.25"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0"
+  }
+}

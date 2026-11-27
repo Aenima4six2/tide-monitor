@@ -1,0 +1,22 @@
+services:
+  tide-monitor:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - '${TIDE_MONITOR_BIND:-127.0.0.1}:${TIDE_MONITOR_PORT:-8787}:8787'
+    environment:
+      APP_USER: ${APP_USER:-tides}
+      APP_PASSWORD: ${APP_PASSWORD:-}
+      REQUIRE_AUTH: ${REQUIRE_AUTH:-1}
+      TIDE_MONITOR_BIND: ${TIDE_MONITOR_BIND:-127.0.0.1}
+      APP_ACCOUNTS_JSON: ${APP_ACCOUNTS_JSON:-}
+      APP_PUBLIC_ORIGIN: ${APP_PUBLIC_ORIGIN:-}
+      NWS_USER_AGENT: ${NWS_USER_AGENT:-TideMonitor/0.1}
+      LOCAL_STATIONS_JSON: ${LOCAL_STATIONS_JSON:-}
+      USGS_API_KEY: ${USGS_API_KEY:-}
+      DISCORD_WEBHOOK_URL: ${DISCORD_WEBHOOK_URL:-}
+    volumes:
+      - tide-data:/app/data
+volumes:
+  tide-data:

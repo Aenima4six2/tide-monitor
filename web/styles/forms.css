@@ -1,0 +1,221 @@
+dialog {
+  width: min(610px, calc(100% - 28px));
+  padding: 0;
+  max-height: calc(100dvh - 28px);
+  border: 1px solid #34505e;
+  border-radius: 15px;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 20px 85px #03090fbf;
+}
+dialog::backdrop {
+  background: #04090cb8;
+  backdrop-filter: blur(3px);
+}
+.dialog-head {
+  padding: 13px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+.icon-button {
+  color: var(--teal);
+}
+.form,
+.advisory-detail {
+  padding: 16px 18px;
+  display: grid;
+  gap: 13px;
+}
+.form p,
+.advisory-detail p {
+  color: var(--muted);
+  font-size: 0.89rem;
+  line-height: 1.6;
+}
+.advisory-detail .notice-time {
+  color: #ffd399;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+.advisory-text {
+  white-space: pre-line;
+}
+.advisory-detail .outline-btn {
+  justify-self: end;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.field {
+  display: grid;
+  gap: 5px;
+  color: #d1e3ed;
+  font-size: 0.86rem;
+  font-weight: 750;
+  min-width: 0;
+}
+.field > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.field input,
+.field textarea,
+.field select {
+  min-width: 0;
+  width: 100%;
+  border-radius: 7px;
+  border: 1px solid #3a5564;
+  background: var(--recess);
+  color: var(--ink);
+  padding: 8px;
+  font-weight: 500;
+  font-size: 1rem;
+}
+.field input,
+.field select {
+  min-height: 42px;
+}
+.form-lead {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.form-lead svg {
+  color: var(--teal);
+}
+.form-lead .caption {
+  margin: 0 0 0 auto;
+}
+.check-list {
+  display: grid;
+  gap: 8px;
+}
+.check-field {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.9rem;
+}
+input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--teal);
+}
+.dialog-actions {
+  display: flex;
+  justify-content: end;
+  gap: 8px;
+}
+.station-results {
+  display: grid;
+  gap: 5px;
+  max-height: min(52dvh, 415px);
+  overflow: auto;
+  padding-inline: 2px;
+}
+.station-result {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  text-align: left;
+  background: var(--recess);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+.station-result:hover {
+  background: #213e48;
+}
+.station-result > span {
+  flex: 1;
+}
+.station-result small {
+  display: block;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.form .form-error {
+  color: #ffaba8;
+}
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 5;
+  color: #c9ffe9;
+  background: #143d3b;
+  border: 1px solid #488278;
+  padding: 11px 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px #030a12aa;
+}
+.section-info {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-inline: 1px;
+}
+.info-button {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border: 0;
+  padding: 0;
+  border-radius: 50%;
+  color: #8fb8ce;
+  background: transparent;
+}
+.info-button:hover,
+.info-button:focus-visible {
+  background: #264551;
+  color: #c2ffea;
+}
+.info-popover {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 14px 16px;
+  width: min(300px, calc(100% - 26px));
+  border: 1px solid #4c737f;
+  border-radius: 11px;
+  color: var(--ink);
+  background: #172b37;
+  box-shadow: 0 14px 38px #03090ec4;
+  text-align: left;
+}
+.info-popover strong,
+.info-popover span {
+  display: block;
+}
+.info-popover strong {
+  font-family: var(--display);
+  font-size: 1.05rem;
+  color: #bcffe8;
+}
+.info-popover span {
+  margin-top: 5px;
+  font-family: 'Manrope Variable', system-ui, sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: #d1e4ee;
+  font-weight: 500;
+}
+.info-popover button {
+  display: block;
+  margin: 9px 0 0 auto;
+  padding: 4px 8px;
+  font-family: 'Manrope Variable', system-ui, sans-serif;
+  font-size: 0.8rem;
+  background: #23444d;
+  border: 1px solid #416a75;
+  border-radius: 6px;
+  color: #d4fff1;
+}

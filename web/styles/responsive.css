@@ -1,0 +1,149 @@
+@media (max-width: 1090px) {
+  .metric-label .freshness {
+    margin-left: 0;
+  }
+  .metric {
+    padding: 12px;
+  }
+}
+@media (max-width: 805px) {
+  .bar-inner {
+    gap: 12px;
+  }
+  nav a {
+    padding-inline: 8px;
+  }
+  .live-indicator {
+    display: none;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .overview-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dashboard-grid {
+    grid-template-areas: 'levels' 'outlook' 'tides' 'weather';
+  }
+  .gauge-grid,
+  .gauge-grid:has(.tide-panel) {
+    grid-template-areas: 'levels' 'outlook' 'tides';
+  }
+  .plot {
+    height: 246px;
+  }
+  .level-panel .plot {
+    flex-basis: 246px;
+  }
+}
+@media (min-width: 806px) {
+  .weather-panel .weather-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .chart-value {
+    grid-template-columns: minmax(0, max-content) max-content;
+    align-items: baseline;
+    column-gap: 7px;
+  }
+  .chart-value small {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 760px) {
+  .bar-inner {
+    flex-wrap: wrap;
+    min-height: 0;
+    padding-top: 9px;
+    gap: 8px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding-bottom: 8px;
+  }
+  nav a {
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+    font-size: 0.75rem;
+    padding: 5px 1px;
+  }
+}
+@media (max-width: 540px) {
+  .page-heading {
+    align-items: start;
+    flex-direction: column;
+    margin-bottom: 14px;
+    gap: 12px;
+  }
+  .coastal-hero {
+    background-position:
+      center,
+      67% 42%;
+    padding: 17px 15px;
+    border-radius: 13px;
+  }
+  .coastal-hero h1 {
+    max-width: 11ch;
+  }
+  .page-heading p {
+    font-size: 0.88rem;
+  }
+  .metric {
+    min-height: 115px;
+  }
+  .metric-label,
+  .advisory p {
+    font-size: 0.78rem;
+  }
+  .metric-label {
+    gap: 4px;
+  }
+  .metric-label > svg {
+    display: none;
+  }
+  .metric-label .info-button {
+    width: 20px;
+    height: 20px;
+  }
+  .metric-foot {
+    font-size: 0.77rem;
+  }
+  .advisory {
+    padding: 9px;
+    gap: 6px;
+  }
+  .advisory button {
+    font-size: 0.76rem;
+    padding-inline: 6px;
+  }
+  .advisory > svg {
+    width: 17px;
+  }
+  .history-layout {
+    grid-template-columns: 1fr;
+  }
+  .plot {
+    height: 232px;
+  }
+  .level-panel .plot {
+    flex-basis: 232px;
+  }
+  .station-tabs {
+    gap: 2px;
+  }
+  .station-tabs button {
+    padding: 7px 6px;
+    font-size: 0.77rem;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .panel-heading .solid-btn {
+    min-height: 36px;
+    font-size: 0.8rem;
+    padding-inline: 6px;
+  }
+}

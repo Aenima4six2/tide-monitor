@@ -1,0 +1,302 @@
+.orbit-panel {
+  border: 1px solid #304653;
+  border-radius: 17px;
+  overflow: hidden;
+  background: #0b1823;
+}
+.orbit-toolbar,
+.orbit-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  padding: 12px 18px;
+}
+.orbit-toolbar .segmented button,
+.station-callout small {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+.orbit-toolbar .outline-btn {
+  margin-left: auto;
+  min-height: 34px;
+}
+.orbit-speed {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.orbit-speed select {
+  font: inherit;
+  color: #e2f3ef;
+  background: #10212c;
+  border: 1px solid #39515d;
+  border-radius: 7px;
+  padding: 6px;
+}
+.orbit-timeline,
+.orbit-zoom {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.orbit-timeline {
+  flex-wrap: wrap;
+  padding: 0 18px 12px;
+}
+.orbit-time-track {
+  flex: 1;
+  min-width: 180px;
+}
+.orbit-time-track input {
+  display: block;
+  width: 100%;
+  margin: 0;
+  accent-color: var(--teal);
+}
+.orbit-time-limits {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+}
+.orbit-time-limits time:last-child {
+  text-align: right;
+}
+.orbit-timeline .outline-btn,
+.orbit-zoom .outline-btn {
+  min-height: 32px;
+  padding: 5px 8px;
+}
+.orbit-zoom .chart-now-btn {
+  min-width: 42px;
+}
+.station-callout .orbit-reading-kind {
+  color: #acf4d8;
+}
+.orbit-time,
+.orbit-controls p,
+.orbit-note,
+.orbit-stats p {
+  color: var(--muted);
+  font-size: 0.83rem;
+}
+.orbital-stage {
+  position: relative;
+  isolation: isolate;
+  height: clamp(420px, 43vw, 550px);
+  background: radial-gradient(ellipse at 63% 55%, #162c42 0%, #0a1528 44%, #040c16 80%);
+  border-block: 1px solid #293e50;
+}
+.orbital-stage canvas {
+  height: 100%;
+  width: 100%;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+.orbital-stage canvas:active {
+  cursor: grabbing;
+}
+.station-callout {
+  position: absolute;
+  z-index: 1;
+  top: 12px;
+  left: 12px;
+  width: clamp(210px, 24%, 275px);
+  padding: 12px 15px;
+  border: 1px solid #568e88;
+  border-radius: 11px;
+  background: rgb(10 27 40 / 80%);
+  pointer-events: none;
+}
+.station-callout h2 {
+  font: 600 1.1rem var(--display);
+  margin: 5px 0;
+}
+.station-callout p {
+  color: #c4d6df;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+.station-callout small {
+  color: #9de8cf;
+  font-size: 0.73rem;
+}
+.station-callout .orbit-level {
+  color: #b5ffdf;
+  font: 600 1.8rem var(--display);
+}
+.orbit-level span {
+  font-size: 0.76rem;
+}
+.orbit-controls {
+  justify-content: space-between;
+}
+.orbit-tide-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  padding: 12px 18px;
+  border-top: 1px solid var(--border);
+}
+.orbit-tide-controls .segmented {
+  flex-wrap: wrap;
+}
+.orbit-tide-legend {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.orbit-tide-legend,
+.orbit-tide-controls p {
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+.orbit-tide-legend i {
+  width: 46px;
+  height: 5px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #4684f0, #394b58, #4dedbe);
+}
+.station-bulge {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 8px 0;
+  padding-block: 5px;
+  border-block: 1px solid #35505b;
+}
+.station-bulge svg {
+  flex: 0 0 92px;
+  width: 92px;
+}
+.station-bulge.latitude-profile {
+  display: grid;
+  gap: 2px;
+}
+.latitude-profile svg {
+  width: 100%;
+}
+.station-bulge figcaption {
+  display: grid;
+  gap: 4px;
+  flex: 1 0 94px;
+  font-size: 0.74rem;
+}
+.station-bulge figcaption strong {
+  color: #a9f3d9;
+}
+.station-bulge figcaption span {
+  color: var(--muted);
+}
+.station-bulge .day-high-key {
+  color: #ffcc84;
+}
+.scene-forecast {
+  padding: 16px 18px;
+  border-top: 1px solid var(--border);
+}
+.scene-forecast h2 {
+  font: 600 1.1rem var(--display);
+}
+.scene-forecast p {
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin-block: 6px;
+}
+.scene-tides {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+.scene-tides button {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 4px;
+  padding: 9px 12px;
+  text-align: left;
+  border: 1px solid #35505b;
+  border-radius: 8px;
+  background: #101f2d;
+  color: #dbeef3;
+}
+.scene-tides button:hover {
+  border-color: var(--teal);
+}
+.scene-tides b,
+.scene-tides time {
+  font-size: 0.75rem;
+}
+.scene-tides time {
+  grid-column: span 2;
+  color: var(--muted);
+}
+.orbit-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-block: 1px solid var(--border);
+}
+.orbit-stats > div {
+  padding: 16px clamp(12px, 2vw, 25px);
+}
+.orbit-stats > div + div {
+  border-left: 1px solid var(--border);
+}
+.orbit-stats small {
+  color: var(--teal);
+  font-weight: 650;
+}
+.orbit-stats h3 {
+  font-family: var(--display);
+  margin: 4px 0;
+}
+.orbit-note {
+  padding: 14px 18px;
+}
+@media (max-width: 600px) {
+  .station-callout {
+    left: 8px;
+    top: 8px;
+    width: min(75%, 245px);
+    padding: 8px 11px;
+  }
+  .station-level-gauge svg {
+    width: 56px;
+    flex-basis: 56px;
+  }
+  .orbit-stats {
+    grid-template-columns: 1fr;
+  }
+  .orbit-stats > div + div {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+  .orbit-toolbar {
+    padding: 10px;
+  }
+  .orbit-time {
+    order: 3;
+    width: 100%;
+  }
+  .orbital-stage {
+    height: clamp(510px, 76svh, 640px);
+  }
+  .orbit-timeline {
+    padding-inline: 10px;
+  }
+  .orbit-time-track {
+    flex: 1 0 100%;
+    order: 1;
+  }
+}

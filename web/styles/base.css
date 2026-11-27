@@ -1,0 +1,77 @@
+﻿:root {
+  font-family: 'Manrope Variable', 'Segoe UI', system-ui, sans-serif;
+  color-scheme: dark;
+  color: #eaf4fa;
+  background: #08121b;
+  font-synthesis: none;
+  --display: 'Space Grotesk Variable', 'Manrope Variable', system-ui, sans-serif;
+  --ink: #eaf4fa;
+  --muted: #a5bac8;
+  --teal: #79e5c8;
+  --border: #263b48;
+  --panel: #111f2b;
+  --recess: #0d1924;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 300px;
+}
+.app {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 26% 5%, #122733 0, transparent 50%), #08121b;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.65;
+}
+a {
+  color: var(--teal);
+}
+a:hover {
+  text-decoration: underline;
+}
+:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+}
+h1 {
+  font-size: clamp(2.15rem, 4.35vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+  font-weight: 650;
+}
+h2 {
+  font-size: 1.32rem;
+  letter-spacing: -0.035em;
+  line-height: 1.16;
+  font-weight: 650;
+}
+h3 {
+  font-size: 1.08rem;
+}
+svg {
+  flex-shrink: 0;
+}

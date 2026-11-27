@@ -1,0 +1,408 @@
+.shell {
+  max-width: 1510px;
+  margin: auto;
+  padding-inline: clamp(15px, 4vw, 65px);
+}
+.topbar {
+  background: #0b1721;
+  color: #f0f8fb;
+  border-bottom: 1px solid #223541;
+}
+.bar-inner {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 4vw, 62px);
+  min-height: 72px;
+}
+.brand,
+nav a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+.brand {
+  gap: 12px;
+  color: #f3faff;
+  font-family: var(--display);
+  font-size: 1.23rem;
+  font-weight: 650;
+  letter-spacing: -0.045em;
+  margin-right: auto;
+  white-space: nowrap;
+}
+.brand:hover,
+nav a:hover {
+  text-decoration: none;
+}
+.brand-icon {
+  display: grid;
+  place-items: center;
+  color: #103534;
+  background: linear-gradient(145deg, #adf4de, #60d2b5);
+  width: 39px;
+  height: 39px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #79e5c826;
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+nav a {
+  gap: 7px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 0.91rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+nav a:hover,
+nav a[aria-current] {
+  background: #1b3240;
+  color: #d9fff3;
+}
+.bar-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.live-indicator {
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-inline: 4px 8px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.live-indicator i {
+  flex: 0 0 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f6bd79;
+}
+.live-indicator.online i {
+  background: #6ee0a8;
+  box-shadow: 0 0 0 4px #6ee0a825;
+}
+.settings-btn,
+.icon-button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  color: #c7e2ec;
+  background: #142631;
+  border: 1px solid #29404e;
+}
+.settings-btn:hover,
+.icon-button:hover {
+  background: #223d4c;
+  color: #e9fffa;
+}
+.main {
+  padding-top: clamp(17px, 2.4vw, 29px);
+}
+.page-heading {
+  margin-bottom: 22px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+}
+.page-heading p {
+  color: var(--muted);
+  margin-top: 8px;
+}
+.log-readings {
+  margin-block: 10px;
+  padding-left: 12px;
+  border-left: 2px solid var(--border);
+}
+.log-readings > div + div {
+  margin-top: 9px;
+}
+.coastal-hero {
+  min-height: clamp(156px, 13vw, 184px);
+  padding: clamp(18px, 2.2vw, 31px);
+  border: 1px solid #34515b;
+  border-radius: 18px;
+  color: #f3fbff;
+  background:
+    linear-gradient(90deg, #091823f8 0%, #091823e2 24%, #09182383 57%, #09182333 100%),
+    url('../assets/tidal-creek.jpg') center 43% / cover;
+  box-shadow: 0 12px 38px #030c1460;
+}
+.coastal-hero p {
+  color: #d0e3ed;
+}
+.location {
+  font-size: 0.85rem;
+  font-weight: 750;
+  color: var(--teal);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 12px;
+  padding: 6px 9px;
+  border: 1px solid #527477;
+  border-radius: 7px;
+  background: #102831;
+  text-align: left;
+}
+.location:hover {
+  background: #23444c;
+}
+.solid-btn,
+.outline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  justify-content: center;
+  white-space: nowrap;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 9px 13px;
+  min-height: 42px;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+.solid-btn {
+  color: #102d2b;
+  background: #8be9cf;
+  border-color: #a6f1dc;
+  box-shadow: 0 4px 16px #8be9cf16;
+}
+.solid-btn:hover {
+  background: #b3f7e3;
+}
+.outline-btn {
+  color: var(--teal);
+  background: #142631;
+  border-color: #345963;
+}
+.outline-btn:hover {
+  background: #1b3c44;
+  text-decoration: none;
+}
+.advisory {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  margin-bottom: 16px;
+  border: 1px solid #735437;
+  border-radius: 11px;
+  padding: 10px 14px;
+  background: linear-gradient(90deg, #382920, #2b221f);
+  color: #ffd399;
+}
+.advisory div {
+  flex: 1;
+}
+.advisory p {
+  color: #ebc6a1;
+  font-size: 0.83rem;
+  margin-top: 2px;
+}
+.advisory button {
+  font-weight: 800;
+  font-size: 0.87rem;
+  white-space: nowrap;
+  background: #4a3528;
+  color: #ffe0b5;
+  border: 1px solid #7e5d3f;
+  padding: 6px 10px;
+  border-radius: 7px;
+}
+.advisory button:hover {
+  background: #62452f;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.metric,
+.panel {
+  border-radius: 15px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 24px #040d1724;
+}
+.metric {
+  min-height: 119px;
+  padding: 12px 16px;
+}
+.metric.featured {
+  background: linear-gradient(143deg, #183a3d, #11292f 70%);
+  border-color: #3b6d69;
+}
+.metric-label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: #c9dde8;
+  font-weight: 750;
+  font-size: 0.88rem;
+  flex-wrap: wrap;
+}
+.metric-label .freshness {
+  margin-left: auto;
+}
+.metric-label svg,
+.panel-heading > svg {
+  color: var(--teal);
+}
+.reading {
+  font-family: var(--display);
+  font-size: clamp(1.95rem, 3.35vw, 3rem);
+  font-weight: 660;
+  line-height: 1.06;
+  letter-spacing: -0.065em;
+  margin-top: 11px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.featured .reading {
+  color: #aeffe7;
+}
+.reading span {
+  font-family: 'Manrope Variable', system-ui, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+.metric-foot {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.4;
+  margin-top: 7px;
+}
+.metric-foot svg,
+.metric-foot b {
+  color: var(--teal);
+}
+.freshness {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  white-space: nowrap;
+  padding: 3px 7px;
+  border-radius: 40px;
+  background: #243340;
+  color: #b7cbd8;
+  font-weight: 780;
+  font-size: 0.72rem;
+}
+.freshness i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.freshness.current {
+  background: #1c3c37;
+  color: #9cf0cb;
+}
+.freshness.stale {
+  background: #483824;
+  color: #ffd180;
+}
+.overview-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(270px, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.dashboard-grid {
+  grid-template-areas: 'levels outlook' 'levels tides' 'weather weather';
+}
+.dashboard-grid .level-panel {
+  grid-area: levels;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.dashboard-grid .outlook {
+  grid-area: outlook;
+}
+.dashboard-grid .weather-panel {
+  grid-area: weather;
+}
+.dashboard-grid .tide-panel {
+  grid-area: tides;
+}
+.gauge-grid {
+  grid-template-areas: 'levels outlook';
+}
+.gauge-grid:has(.tide-panel) {
+  grid-template-areas: 'levels outlook' 'levels tides';
+}
+.panel {
+  padding: clamp(14px, 1.75vw, 23px);
+  min-width: 0;
+}
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 11px;
+  margin-bottom: 14px;
+}
+.heading-with-info {
+  display: flex;
+  align-items: center;
+  column-gap: 4px;
+}
+.panel-heading p,
+.caption {
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.47;
+  margin-top: 5px;
+}
+.caption svg {
+  vertical-align: -0.15em;
+}
+.segmented {
+  display: flex;
+  padding: 3px;
+  gap: 2px;
+  background: var(--recess);
+  border: 1px solid #263b47;
+  border-radius: 8px;
+}
+.segmented button,
+.station-tabs button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 750;
+  padding: 6px 9px;
+  white-space: nowrap;
+}
+.segmented .selected,
+.station-tabs .selected {
+  background: #254551;
+  color: #beffe9;
+}
+.level-panel .panel-heading {
+  flex-wrap: wrap;
+}
+.chart-ranges {
+  flex-wrap: wrap;
+}
